@@ -1,0 +1,18 @@
+{
+  "scope": "fresh-directory static and unit verification only; no browser fixed tests",
+  "javascript_syntax": "PASS",
+  "python_test_runner_syntax": "PASS",
+  "history_unit_stdout": "4 isolated assertions groups PASS",
+  "app_sha256": "f9cad80f408850759bdd99dfc16287622ec7758d3e22b0ace156248258ec3cdf",
+  "fixed_tests_status": "NOT_VERIFIED",
+  "remote_start_blob_match": "UNVERIFIED",
+  "end_commit": "PENDING",
+  "recheck": {
+    "history_unit": "PASS (4 groups)",
+    "javascript_syntax": "PASS",
+    "python_runner_syntax": "PASS",
+    "local_file_navigation": "BLOCKED_BY_ADMINISTRATOR (preflight only)",
+    "remote_download": "DNS timeout (no source comparison)",
+    "fixed_tests": "NOT_VERIFIED"
+  }
+}

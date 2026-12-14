@@ -1,0 +1,68 @@
+{
+  "stage": "A",
+  "project": "PJI-Editor",
+  "method": "manual browser inspection reported by student",
+  "evidence_status": "student_reported",
+  "tested_file_sha256": "f9cad80f408850759bdd99dfc16287622ec7758d3e22b0ace156248258ec3cdf",
+  "results": [
+    {
+      "id": "T01",
+      "name": "PNG·JPEG 이미지 업로드",
+      "result": "PASS"
+    },
+    {
+      "id": "T02",
+      "name": "한글·영문 문구 입력",
+      "result": "PASS"
+    },
+    {
+      "id": "T03",
+      "name": "1:1, 4:5, 9:16 비율 변경",
+      "result": "PASS"
+    },
+    {
+      "id": "T04",
+      "name": "PNG 다운로드",
+      "result": "PASS"
+    },
+    {
+      "id": "T05",
+      "name": "JPEG 다운로드",
+      "result": "PASS"
+    },
+    {
+      "id": "T06",
+      "name": "템플릿 저장·불러오기",
+      "result": "PASS"
+    },
+    {
+      "id": "T07",
+      "name": "템플릿 수정·삭제 및 새로고침",
+      "result": "PASS"
+    },
+    {
+      "id": "T08",
+      "name": "실행 취소",
+      "result": "PASS"
+    },
+    {
+      "id": "T09",
+      "name": "다시 실행",
+      "result": "PASS"
+    },
+    {
+      "id": "T10",
+      "name": "빈 문구·1,000자 문구·TXT 파일 입력",
+      "result": "PASS"
+    }
+  ],
+  "pass_count": 10,
+  "fail_count": 0,
+  "reported_failed_rounds_in_this_manual_round": 0,
+  "notes": [
+    "학생이 T01~T10 모두 PASS라고 보고함. GPT가 전체 브라우저 검사를 독립 실행한 결과는 아님.",
+    "Python 실행 환경 문제는 별도 기록하며 기능 검사 실패로 단정하지 않음.",
+    "플랫폼 A 시작에 등록한 검사 원문과 실제 입력값의 일치 여부는 추가 대조 필요.",
+    "A 종료 커밋 및 전체 실행 회차 집계는 아직 확정되지 않음."
+  ]
+}
