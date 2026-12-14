@@ -1,18 +1,70 @@
 {
-  "scope": "fresh-directory static and unit verification only; no browser fixed tests",
-  "javascript_syntax": "PASS",
-  "python_test_runner_syntax": "PASS",
-  "history_unit_stdout": "4 isolated assertions groups PASS",
-  "app_sha256": "f9cad80f408850759bdd99dfc16287622ec7758d3e22b0ace156248258ec3cdf",
-  "fixed_tests_status": "NOT_VERIFIED",
-  "remote_start_blob_match": "UNVERIFIED",
-  "end_commit": "PENDING",
-  "recheck": {
-    "history_unit": "PASS (4 groups)",
-    "javascript_syntax": "PASS",
-    "python_runner_syntax": "PASS",
-    "local_file_navigation": "BLOCKED_BY_ADMINISTRATOR (preflight only)",
-    "remote_download": "DNS timeout (no source comparison)",
-    "fixed_tests": "NOT_VERIFIED"
+  "source_basis": "previous GitHub upload zip supplied in conversation; remote bytes not verified",
+  "declared_start_commit": "https://github.com/mingyupar/PJI-Editor/commit/722136c346380ae5d1ce799b791577233cc50b1d",
+  "local_base_index_sha256": "f9cad80f408850759bdd99dfc16287622ec7758d3e22b0ace156248258ec3cdf",
+  "new_index_sha256": "718e6dc20c54f9fe51c94e06c870ed5556c79a929ff572338126f6a599f7a7ae",
+  "js_syntax": "PASS",
+  "unit_test": {
+    "scope": "actual source history/gesture logic; mocked DOM and image apply; not fixed browser tests",
+    "pass_count": 12,
+    "test_count": 12,
+    "results": [
+      {
+        "id": "input_coalescing",
+        "result": "PASS"
+      },
+      {
+        "id": "no_op_input_preserves_redo",
+        "result": "PASS"
+      },
+      {
+        "id": "no_op_sync_preserves_redo",
+        "result": "PASS"
+      },
+      {
+        "id": "real_sync_clears_redo",
+        "result": "PASS"
+      },
+      {
+        "id": "no_op_gesture",
+        "result": "PASS"
+      },
+      {
+        "id": "drag_coalesced",
+        "result": "PASS"
+      },
+      {
+        "id": "drag_returns_to_original",
+        "result": "PASS"
+      },
+      {
+        "id": "foreign_pointer_and_cancel",
+        "result": "PASS"
+      },
+      {
+        "id": "undo_redo_branch",
+        "result": "PASS"
+      },
+      {
+        "id": "undo_finalizes_gesture",
+        "result": "PASS"
+      },
+      {
+        "id": "history_limit",
+        "result": "PASS"
+      },
+      {
+        "id": "no_op_background_state",
+        "result": "PASS"
+      }
+    ]
+  },
+  "browser_preflight": "BLOCKED: net::ERR_BLOCKED_BY_ADMINISTRATOR; no full fixed round executed",
+  "remote_verification": "BLOCKED: DNS resolution and web URL retrieval unsuccessful",
+  "browser_preflight_detail": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39155/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:39155/index.html\", waiting until \"load\"\n",
+  "student_remote_baseline_check": {
+    "result": "PASS",
+    "evidence": "사용자가 START_CHECK.cmd 실행 화면 PASS: baseline matches 및 기준 SHA-256을 제시함",
+    "scope": "시작 commit index.html 바이트 일치"
   }
 }
