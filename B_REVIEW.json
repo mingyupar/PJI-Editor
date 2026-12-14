@@ -1,0 +1,65 @@
+{
+  "review_scope": "Independent GPT review of unmodified Gemini V8 output, not Gemini test claims",
+  "base_commit": "a4afc41462baa8495670e340bd4c85bab260002e",
+  "base_sha256": "718e6dc20c54f9fe51c94e06c870ed5556c79a929ff572338126f6a599f7a7ae",
+  "candidate_sha256": "b3f21c64da48c8b2e0edd92a337851761c2be4b9b0502ad2e09e9125fc712148",
+  "python_compile": "PASS",
+  "patch_apply": "PASS",
+  "javascript_syntax": "PASS",
+  "original_unit_exit": 1,
+  "original_unit_output": "{\n  \"scope\": \"actual source history/gesture logic; mocked DOM and image apply; not fixed browser tests\",\n  \"pass_count\": 0,\n  \"test_count\": 12,\n  \"results\": [\n    {\n      \"id\": \"input_coalescing\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"no_op_input_preserves_redo\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"no_op_sync_preserves_redo\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"real_sync_clears_redo\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"no_op_gesture\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"drag_coalesced\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"drag_returns_to_original\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"foreign_pointer_and_cancel\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"undo_redo_branch\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"undo_finalizes_gesture\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"history_limit\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    },\n    {\n      \"id\": \"no_op_background_state\",\n      \"result\": \"FAIL\",\n      \"detail\": \"ReferenceError: isRestoringSnapshot is not defined\"\n    }\n  ]\n}\n",
+  "new_unit_exit": 1,
+  "new_unit_output": "patched_index.js:5\nfor(const [key,[name,a,z]] of Object.entries(backgrounds)){let b=document.createElement('button');b.dataset.bg=key;let sw=document.createElement('span');sw.className='swatch';sw.style.background=artworkSources[key]?`center / cover no-repeat url(${artworkSources[key]})`:`linear-gradient(135deg,${a},${z})`;b.append(sw,document.createTextNode(name));b.onclick=()=>mutateSync(()=>{s.bg=key;s.image=null;img=null;sync()});$('backgrounds').append(b)}\n                                                                                                                                                                                                                                                                                                                                       ^\n\nTypeError: document.createTextNode is not a function\n    at patched_index.js:5:328\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at loadPatchedScript (/mnt/data/t05_b_v8_review/test_history_unit_B.js:205:6)\n    at runAll12ExistingPlusAsyncChecks (/mnt/data/t05_b_v8_review/test_history_unit_B.js:228:29)\n    at Object.<anonymous> (/mnt/data/t05_b_v8_review/test_history_unit_B.js:313:1)\n    at Module._compile (node:internal/modules/cjs/loader:1730:14)\n    at Object..js (node:internal/modules/cjs/loader:1895:10)\n    at Module.load (node:internal/modules/cjs/loader:1465:32)\n    at Function._load (node:internal/modules/cjs/loader:1282:12)\n",
+  "fixed_browser_attempt": {
+    "test_count": 10,
+    "pass_count": null,
+    "error_round_count": null,
+    "status": "BLOCKED",
+    "detail": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:46301/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:46301/index.html\", waiting until \"load\"\n",
+    "results": [
+      {
+        "id": "T01",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T02",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T03",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T04",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T05",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T06",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T07",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T08",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T09",
+        "result": "NOT_RUN"
+      },
+      {
+        "id": "T10",
+        "result": "NOT_RUN"
+      }
+    ]
+  },
+  "feature_completion": "PARTIAL_UNVERIFIED",
+  "usage": "Not supplied; do not infer or replace actual B usage",
+  "note": "Official fixed-test error rounds cannot be calculated from patch, unit-test, or blocked browser checks."
+}

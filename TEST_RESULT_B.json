@@ -1,0 +1,29 @@
+{
+  "stage": "T05 B",
+  "status": "NOT_RUN",
+  "base_commit": "a4afc41462baa8495670e340bd4c85bab260002e",
+  "end_commit": null,
+  "base_index_sha256": "718e6dc20c54f9fe51c94e06c870ed5556c79a929ff572338126f6a599f7a7ae",
+  "time_limit_minutes": 60,
+  "request_limit": 15,
+  "time_minutes": null,
+  "request_count": null,
+  "test_count": 10,
+  "pass_count": null,
+  "error_round_count": null,
+  "completed_rounds": 0,
+  "results": [
+    { "id": "T01", "result": "NOT_RUN" },
+    { "id": "T02", "result": "NOT_RUN" },
+    { "id": "T03", "result": "NOT_RUN" },
+    { "id": "T04", "result": "NOT_RUN" },
+    { "id": "T05", "result": "NOT_RUN" },
+    { "id": "T06", "result": "NOT_RUN" },
+    { "id": "T07", "result": "NOT_RUN" },
+    { "id": "T08", "result": "NOT_RUN" },
+    { "id": "T09", "result": "NOT_RUN" },
+    { "id": "T10", "result": "NOT_RUN" }
+  ],
+  "note": "실행하지 않은 검사는 PASS로 기록하지 않고 NOT_RUN으로 유지함. 로컬에서 T01~T10 실행 후 실제 결과를 반영해야 함."
+}
+
